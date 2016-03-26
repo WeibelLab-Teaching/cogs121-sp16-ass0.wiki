@@ -1,0 +1,135 @@
+#COGS 121 - Assignment 0
+*Due: Thursday 4/7, 01:59pm*
+
+The purpose of this assignment is to learn basic setup for a web application based on Node.js. This assignment is divided into two major parts: (1) Node.js configuration, and (2) MongoDB setup. By the end of this assignment, students should be comfortable handling ``node_modules``, ``package.json``, and database. *This is an individual assignment*.
+
+##Note
+* This assignment should be done individually.
+* Given boilerplate is broken (intentionally). This is to enforce learning of how Node.js/Express works. You may use labs from COGS120/CSE170 to help fix these bugs. http://d.ucsd.edu/class/intro-hci/2016/lab/lab4/
+
+##Goal:
+* Refresh technical materials from prerequisite course (COGS 120)
+* Understand basics of Node.js (dealing with ``package.json`` and ``node_modules``)
+* Utilize MongoDB to create a simple application
+
+##Before Starting
+Create a GitHub account (If you already have one, great!) http://www.github.com
+
+**Set up your programming environment:**
+* Mac users, please refer to [Mac Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Mac-Setup-Instructions).
+* Windows users, please refer to [Windows Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Windows-Setup-Instructions).
+* Linux users:
+    * Install Node.js, git, MongoDB with your favorite package manager and test it out. Then install Heroku Toolbelt
+https://toolbelt.heroku.com/
+
+Create a Heroku account (If you already have one, great!) http://www.heroku.com/
+You will need to link a credit card to it to use their databases (but as long as you use the free tier, you will never get charged).
+
+##The Assignment (Part I)
+Part I primarily focuses on how to manage node modules and execute Node.js server. This guideline does not guarantee to lead you to a solution, but rather help you figure out how to get started. You may use https://docs.npmjs.com/files/package.json, https://www.youtube.com/watch?v=AcA9SgAwgBo, Piazza, and other online resources to solve your problem(s).
+
+1. **Fork** and **clone** the boilerplate from this repository: https://github.com/WeibelLab-Teaching/cogs121-sp16-ass0
+
+2. On your terminal or command prompt, type ``npm init``
+    * Fill-in appropriate information.
+    * If you do not know just press "enter" or "return"
+    * This will generate ``package.json`` file at the root directory of your project
+
+3. Install following Node.js dependencies: express, express-handlebars, body-parser
+    * e.g. ``npm install express --save``
+    * Try installing without ``--save`` and check ``package.json`` (nothing should happen)
+    * Then try installing with ``--save`` and check ``package.json`` (something should have changed)
+
+4. Open ``package.json`` and add ``"start": "node server.js"`` under ``scripts``
+ 
+    ```
+    "scripts" : {
+        "start": "node server.js"
+    }
+    ```
+
+5. Try ``npm start`` on your terminal or command prompt ...
+    * Yes, it should throw error(s).
+    * As mentioned above, this boilerplate is broken. Your job is to fix them. How? 
+    * You know you have fixed your issues if you see: ```Express server listening on port 3000``` on your terminal or command prompt
+    * You can close the server by pressing ctrl+c 
+
+6. Open an internet browser, and go to ``localhost:3000``.
+    * You should see an ugly looking form with "email" and "content label.
+    * There's no functionality for this form yet.
+
+##The Assignment (Part II)
+Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. For this assignment, MongoDB will primary framework for database; later in the course, you will explore other mechanisms of database such as SQL. You may use http://d.ucsd.edu/class/intro-hci/2015/lab/lab7/index.html, http://mongoosejs.com/docs/, Piazza, or other online resources to solve your problem(s).
+
+1. Install following Node.js dependencies: mongodb, mongoose
+    * Refer to Part I on how to install Node.js dependencies
+    * Make sure all of your Node.js dependencies are shown in ``package.json``
+
+2. Create two directories under root directory of your project; each named ``dbpath`` and ``log``.
+
+3. Open ``package.json`` and add ``"prestart": "mongod --dbpath dbpath --logpath log/mongod.log&"`` under ``scripts``
+ 
+    ```
+    "scripts" : {
+        "prestart": "mongod --dbpath dbpath --logpath log/mongod.log&",
+        "start": "node server.js"
+    }
+    ```
+
+4. Open ``server.js`` and uncomment "Database Connection" section.
+    * Try ``npm start`` again. The server should be running along with the message "Database connected successfully."
+    * Close the server.
+    * If you see the following message on your terminal, you may ignore that message
+
+    ```
+    { [Error: Cannot find module '../build/Release/bson'] code: 'MODULE_NOT_FOUND' }
+    js-bson: Failed to load c++ bson extension, using pure JS version
+    ```
+
+5. Create ``models.js`` under root directory of your project
+    * Create a schema that has attributes of “email” (String), “content” (String), and “created” (Date)
+    * Make sure they export (e.g. ``exports.Message = Mongoose.model('Message', MessageSchema);``) 
+
+6. Add a route "/message" with post request in your ``server.js``
+    * e.g. ``app.post("/message", router.message.send);``
+
+7. Create a ``message.js`` under ``routes`` directory of your project
+    * This file should be responsible for receiving contents from a POST request and save it to database (Message schema)
+    * You can obtain POST request contents from ``req.body`` (for GET request, it would be ``req.params`` or ``req.query``)
+    * Here is the starter code for ``message.js``. It is your job to figure out how to solve this portion.
+
+    ```
+    var models = require('../models');
+
+    exports.send = function(req, res) {
+        console.log(req.body); // help you see what is inside of req.body
+        // your solution here
+    };
+    ```
+
+8. Modify ``index.js`` under ``routes`` directory of your project
+    * Specifically, modify a function of ``exports.view``
+    * This function should grab all the information from Message schema render it with those data.
+
+9. For both 7 and 8, make sure to do error handling
+
+10. Type ``npm start`` and check ``localhost:3000``
+    * You should be able to type and submit your email and content through your form.
+    * When you refresh ``localhost:3000`` again, you should see your submitted message! (Yay!)
+    * If you encounter any error, it is your responsibility to fix them
+
+##The Assignment (Part III; optional)
+Part III is optional, but is a critical learning process for this course. It is highly recommend that you go through this part if time permits. This part of the assignment is flexible with no strict guideline. Your job is to do following:
+* Redesign this web application. It is expected that as a designer to improve an application for better usability, interface design, etc.
+* You may also attempt to change aesthetics of this application with CSS and/or (client-side) JavaScript
+* You may choose to use any CSS and JavaScript framework for this assignment
+    * ***CSS***: Bootstrap, Foundation, Flat-UI, SASS/LESS, Bourbon, etc. (or no framework is fine too)
+    * ***JavaScript***: Angular, React, Underscore, JQuery, Backbone, etc. (or vanilla JS is fine too)
+
+##Deploy to GitHub and Heroku
+Once you are done, your assignment should be saved under your own Assignment0 GitHub repository and personal Heroku link.
+* As refresher, you may refer to http://d.ucsd.edu/class/intro-hci/2016/lab/lab1/ for basic instructions on source control. *You may ignore vagrant portion*.
+* For instructions on Heroku, you may refer to http://d.ucsd.edu/class/intro-hci/2016/lab/lab2/ starting at slide 17.
+
+##Submission Guidelines: 
+Submission direction and links are to be announced.
