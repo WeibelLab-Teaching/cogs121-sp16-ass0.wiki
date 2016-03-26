@@ -130,6 +130,8 @@ Part III is optional, but is a critical learning process for this course. It is 
 Once you are done, your assignment should be saved under your own Assignment0 GitHub repository and personal Heroku link.
 * As refresher, you may refer to http://d.ucsd.edu/class/intro-hci/2016/lab/lab1/ for basic instructions on source control. *You may ignore vagrant portion*.
 * For instructions on Heroku, you may refer to http://d.ucsd.edu/class/intro-hci/2016/lab/lab2/ starting at slide 17.
+    * In addition to this, you also need to type ``heroku addons:add mongolab`` on terminal or command prompt
+    * Make sure "mLab MongoDB" is available under your Heroku app's resources.
 
 ##Submission Guidelines: 
 Submission direction and links are to be announced.
