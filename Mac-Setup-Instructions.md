@@ -11,8 +11,8 @@ https://developer.apple.com/downloads/ and select Command Line Tools for Xcode (
 in a single line and press enter. It will install homebrew onto your laptop (You might need to type in administrative password). 
 * Once homebrew is installed, type `brew doctor` and make sure it doesn’t have any problems (warnings are ok).
 
-##Install Nodejs and MongoDB
-* Then, we want to install nodejs and mongodb through homebrew. We’ll type 
+##Install Node.js and MongoDB
+* Then, we want to install Node.js and MongoDB through Homebrew. We’ll type 
 `brew install node mongodb` 
 * Once that prompt is done, make sure they’re actually installed.
 ```
@@ -23,7 +23,7 @@ mongod --version
 Ensure all of the above return version values.
 
 ##Setup GitHub
-Then, we need to generate SSH keys for github. Login/Create a github account and follow these instructions.
+Then, we need to generate SSH keys for GitHub. Login/Create a GitHub account and follow these instructions.
 https://help.github.com/articles/generating-ssh-keys
 
 ##Setup Heroku
