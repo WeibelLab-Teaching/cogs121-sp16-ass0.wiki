@@ -16,8 +16,8 @@ The purpose of this assignment is to learn basic setup for a web application bas
 Create a GitHub account (If you already have one, great!) http://www.github.com
 
 **Set up your programming environment:**
-* Mac users, please refer to [Mac Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Mac-Setup-Instructions).
-* Windows users, please refer to [Windows Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Windows-Setup-Instructions).
+* Mac users, please refer to [Mac Setup Instructions](https://github.com/WeibelLab-Teaching/cogs121-sp16-ass0/wiki/Mac-Setup-Instructions).
+* Windows users, please refer to [Windows Setup Instructions](https://github.com/WeibelLab-Teaching/cogs121-sp16-ass0/wiki/Windows-Setup-Instructions).
 * Linux users:
     * Install Node.js, git, MongoDB with your favorite package manager and test it out. Then install Heroku Toolbelt
 https://toolbelt.heroku.com/
