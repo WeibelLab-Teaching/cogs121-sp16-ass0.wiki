@@ -1,5 +1,5 @@
 #COGS 121 - Assignment 0
-*Due: Thursday 4/7, 01:59pm*
+*Due: Thursday 4/7, 12:00pm*
 
 The purpose of this assignment is to learn basic setup for a web application based on Node.js. This assignment is divided into two major parts: (1) Node.js configuration, and (2) MongoDB setup. By the end of this assignment, students should be comfortable handling ``node_modules``, ``package.json``, and database. *This is an individual assignment*.
 
