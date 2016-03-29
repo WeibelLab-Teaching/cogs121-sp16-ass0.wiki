@@ -125,8 +125,8 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
     * You can look back at the COGS 120 lab and see how errors are handled there
 
 10. Type ``npm start`` and check ``localhost:3000``
-    * You should be able to type and submit your email and content through your form and see all messages displayed below the form
-    * When you refresh ``localhost:3000`` again, you should see your submitted message! (Yay!)
+    * You should be able to type and submit your email and content through your form
+    * When you submit, you should see your submitted message! (Yay!) If you submit more messages, you should be able to see all of them displayed below the form
     * If you encounter any error, it is your responsibility to fix them
 
 ##The Assignment (Part III; optional)
