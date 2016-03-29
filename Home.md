@@ -65,7 +65,7 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
     * There's no functionality for this form yet.
 
 ##The Assignment (Part II)
-Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. For this assignment, MongoDB will primary framework for database; later in the course, you will explore other mechanisms of database such as SQL. You may use http://d.ucsd.edu/class/intro-hci/2015/lab/lab7/index.html, http://mongoosejs.com/docs/, Piazza, or other online resources to solve your problem(s).
+Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. For this assignment, MongoDB will primary framework for database; later in the course, you will explore other mechanisms of database such as SQL. You may use http://d.ucsd.edu/class/intro-hci/2016/lab/lab_db/, http://mongoosejs.com/docs/, Piazza, or other online resources to solve your problem(s).
 
 1. Install following Node.js dependencies: mongodb, mongoose
     * Refer to Part I on how to install Node.js dependencies
@@ -83,7 +83,7 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
     ```
 
 4. Open ``server.js`` and uncomment "Database Connection" section.
-    * Try ``npm start`` again. The server should be running along with the message "Database connected successfully."
+    * Try ``npm start`` again. If there are any more errors, fix them. After that, the server should be running along with the message "Database connected successfully."
     * Close the server.
     * If you see the following message on your terminal, you may ignore that message
 
@@ -98,11 +98,14 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
 
 6. Add a route "/message" with post request in your ``server.js``
     * e.g. ``app.post("/message", router.message.send);``
+    * Note: the router setup is a little bit different from COGS 120, pay close attention to the router variable and how it is used in server.js
+
 
 7. Create a ``message.js`` under ``routes`` directory of your project
     * This file should be responsible for receiving contents from a POST request and save it to database (Message schema)
+    * After saving the contents, it should redirect back to ``/``
     * You can obtain POST request contents from ``req.body`` (for GET request, it would be ``req.params`` or ``req.query``)
-    * Here is the starter code for ``message.js``. It is your job to figure out how to solve this portion.
+    * Here is the starter code for ``message.js``. It is your job to figure out how to solve this portion
 
     ```
     var models = require('../models');
@@ -115,12 +118,14 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
 
 8. Modify ``index.js`` under ``routes`` directory of your project
     * Specifically, modify a function of ``exports.view``
-    * This function should grab all the information from Message schema render it with those data.
+    * This function should grab all the information from Message schema render it with those data
+    * Hint: look at ``view/index.html`` to see how you might want to format the data
 
 9. For both 7 and 8, make sure to do error handling
+    * You can look back at the COGS 120 lab and see how errors are handled there
 
 10. Type ``npm start`` and check ``localhost:3000``
-    * You should be able to type and submit your email and content through your form.
+    * You should be able to type and submit your email and content through your form and see all messages displayed below the form
     * When you refresh ``localhost:3000`` again, you should see your submitted message! (Yay!)
     * If you encounter any error, it is your responsibility to fix them
 
