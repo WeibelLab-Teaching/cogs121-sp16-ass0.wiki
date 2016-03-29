@@ -127,7 +127,7 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
 10. Type ``npm start`` and check ``localhost:3000``
     * You should be able to type and submit your email and content through your form
     * When you submit, you should see your submitted message! (Yay!) If you submit more messages, you should be able to see all of them displayed below the form
-    * If you encounter any error, it is your responsibility to fix them
+    * If you encounter any errors, it is your responsibility to fix them
 
 ##The Assignment (Part III; optional)
 Part III is optional, but is a critical learning process for this course. It is highly recommend that you go through this part if time permits. This part of the assignment is flexible with no strict guideline. Your job is to do following:
