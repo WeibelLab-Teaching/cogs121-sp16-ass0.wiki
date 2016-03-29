@@ -30,7 +30,7 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
 
 1. **Fork** and **clone** the boilerplate from this repository: https://github.com/WeibelLab-Teaching/cogs121-sp16-ass0
 
-2. On your terminal or command prompt, type ``npm init``
+2. On your terminal or command prompt, type ``npm init`` inside the cogs121-sp16-ass0 directory
     * Fill-in appropriate information.
     * If you do not know just press "enter" or "return"
     * This will generate ``package.json`` file at the root directory of your project
@@ -40,7 +40,12 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
     * Try installing without ``--save`` and check ``package.json`` (nothing should happen)
     * Then try installing with ``--save`` and check ``package.json`` (something should have changed)
 
-4. Open ``package.json`` and add ``"start": "node server.js"`` under ``scripts``
+4. Experiment with utilizing the dependencies in package.json
+    * Delete the node_modules folder which contains all the installed dependencies e.g. ``rm -rf node_modules``
+    * Install all dependencies listed in your package.json using ``npm install``
+    * Viola! All your node modules are back
+
+5. Open ``package.json`` and add ``"start": "node server.js"`` under ``scripts``
  
     ```
     "scripts" : {
@@ -48,13 +53,13 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
     }
     ```
 
-5. Try ``npm start`` on your terminal or command prompt ...
+6. Try ``npm start`` on your terminal or command prompt ...
     * Yes, it should throw error(s).
     * As mentioned above, this boilerplate is broken. Your job is to fix them. How? 
     * You know you have fixed your issues if you see: ```Express server listening on port 3000``` on your terminal or command prompt
     * You can close the server by pressing ctrl+c 
 
-6. Open an internet browser, and go to ``localhost:3000``.
+7. Open an internet browser, and go to ``localhost:3000``.
     * You should see an ugly looking form with "email" and "content label.
     * There's no functionality for this form yet.
 
