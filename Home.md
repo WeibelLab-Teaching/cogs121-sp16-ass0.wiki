@@ -35,7 +35,7 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
     * If you do not know just press "enter" or "return"
     * This will generate ``package.json`` file at the root directory of your project
 
-3. Install following Node.js dependencies: express, express-handlebars, body-parser
+3. Install following Node.js dependencies: express (4.13.4), express-handlebars (3.0.0), body-parser (1.15.0)
     * e.g. ``npm install express --save``
     * Try installing without ``--save`` and check ``package.json`` (nothing should happen)
     * Then try installing with ``--save`` and check ``package.json`` (something should have changed)
@@ -67,7 +67,7 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
 ##The Assignment (Part II)
 Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. For this assignment, MongoDB will primary framework for database; later in the course, you will explore other mechanisms of database such as SQL. You may use http://d.ucsd.edu/class/intro-hci/2016/lab/lab_db/, http://mongoosejs.com/docs/, Piazza, or other online resources to solve your problem(s).
 
-1. Install following Node.js dependencies: mongodb, mongoose
+1. Install following Node.js dependencies: mongodb (1.4.30), mongoose (3.8.23)
     * Refer to Part I on how to install Node.js dependencies
     * Make sure all of your Node.js dependencies are shown in ``package.json``
 
