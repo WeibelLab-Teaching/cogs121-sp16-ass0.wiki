@@ -43,7 +43,7 @@ Part I primarily focuses on how to manage node modules and execute Node.js serve
 4. Experiment with utilizing the dependencies in package.json
     * Delete the node_modules folder which contains all the installed dependencies e.g. ``rm -rf node_modules``
     * Re-install all dependencies listed in your package.json using ``npm install``
-    * Viola! All your node modules are back
+    * Voila! All your node modules are back
     * You can see how this is very useful for package managing, especially if multiple people work on the same project on multiple machines (in fact, npm stands for node package manager)
 
 5. Open ``package.json`` and add ``"start": "node server.js"`` under ``scripts``
