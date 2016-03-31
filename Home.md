@@ -103,6 +103,7 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
     * models.js as the **model**
     * views/index.html as a **view**
     * server.js + routes/index.js as the **controller**
+
     ---
 
 6. **Write code that tells the server what to do when a post request ot made to /message:** Add a route "/message" with post request in your ``server.js``
