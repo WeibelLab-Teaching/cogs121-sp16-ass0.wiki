@@ -103,7 +103,7 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
     * models.js as the **model**
     * views/index.html as a **view**
     * server.js + routes/index.js as the **controller**
-
+    
     ---
 
 6. **Write code that tells the server what to do when a post request ot made to /message:** Add a route "/message" with post request in your ``server.js``
@@ -151,8 +151,8 @@ Part III is optional, but is a critical learning process for this course. It is 
 * Redesign this web application. It is expected that as a designer to improve an application for better usability, interface design, etc.
 * You may also attempt to change aesthetics of this application with CSS and/or (client-side) JavaScript
 * You may choose to use any CSS and JavaScript framework for this assignment
-    * ***CSS*:** Bootstrap, Foundation, Flat-UI, SASS/LESS, Bourbon, etc. (or no framework is fine too)
-    * ***JavaScript*:** Angular, React, Underscore, JQuery, Backbone, etc. (or vanilla JS is fine too)
+    * ** *CSS*:** Bootstrap, Foundation, Flat-UI, SASS/LESS, Bourbon, etc. (or no framework is fine too)
+    * ** *JavaScript*:** Angular, React, Underscore, JQuery, Backbone, etc. (or vanilla JS is fine too)
 
 ## Submission Guidelines:
-Submission direction and links are to be announced.
+Please submit your assignment via this Google Form: <a>http://goo.gl/forms/5jUd5mo2w6</a>
