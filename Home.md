@@ -98,6 +98,13 @@ Part II emphasizes on how to put MongoDB and Node.js together using Mongoose. Fo
     * Create a schema that has attributes of “email” (String), “content” (String), and “created” (Date)
     * Make sure they export (e.g. ``exports.Message = Mongoose.model('Message', MessageSchema);``)
 
+    ---
+    #### This is a good time to learn about the <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller">MVC pattern (model view controller)</a>. In our case, you can think of the structure like this:
+    * models.js as the **model**
+    * views/index.html as a **view**
+    * server.js + routes/index.js as the **controller**
+    ---
+
 6. **Write code that tells the server what to do when a post request ot made to /message:** Add a route "/message" with post request in your ``server.js``
     * e.g. ``app.post("/message", router.message.send);``
     * Note: the router setup is a little bit different from COGS 120, pay close attention to the router variable and how it is used in server.js
