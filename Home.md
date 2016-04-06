@@ -156,3 +156,4 @@ Part III is optional, but is a critical learning process for this course. It is 
 
 ## Submission Guidelines:
 Please submit your assignment via this Google Form: <a>http://goo.gl/forms/5jUd5mo2w6</a>
+Because we will be going over groups in class on Thursday, for now, if you are in a 1PM section, fill out the form for Brian's section and if you are in a 2PM section, fill out the form for Jesse's section. 
